@@ -46,8 +46,8 @@ importers:
         specifier: 2.6.11
         version: 2.6.11
       '@iconify-json/tabler':
-        specifier: ^1.2.52
-        version: 1.2.52
+        specifier: ^1.2.53
+        version: 1.2.53
       '@tailwindcss/typography':
         specifier: ^0.5.19
         version: 0.5.20(tailwindcss@4.3.5)
@@ -424,8 +424,8 @@ packages:
   '@fontsource-variable/dm-sans@5.3.1':
     resolution: {integrity: sha512-0BcrkzE8zG/6tShi1iXIZ2HXRflTtgtKICxRGOOls/+oxrOhDRbDGdmHvRIe4DY6XcDVP6fukIQJGBSmNEygeg==}
 
-  '@iconify-json/tabler@1.2.52':
-    resolution: {integrity: sha512-d+9+aYVvhouVwY3B8muyaIGKVgdIiqWpm8FlVfhfaIkKsZPQ6ugxKle6hnIsWlwnD//Soi49Y7eORRJ2NgumYA==}
+  '@iconify-json/tabler@1.2.53':
+    resolution: {integrity: sha512-EJA1VCrZqZ7CLuijjhiqS+0gRwcywY/UtPm6lQ3gA+B9bvzHfNewtClPBMS1WXac8tLR79Dgiv2PsXyU6uAzUA==}
 
   '@iconify/tools@5.0.14':
     resolution: {integrity: sha512-wJ4ZE3/HZh2iBqLwG+8FOMHe7CMJAJqwSXZSpPwMdj1gZM3Z4t2hbQMVw4Vm45oQ985qn0g89PUIcDEdKTheBA==}
@@ -2559,7 +2559,7 @@ snapshots:
 
   '@fontsource-variable/dm-sans@5.3.1': {}
 
-  '@iconify-json/tabler@1.2.52':
+  '@iconify-json/tabler@1.2.53':
     dependencies:
       '@iconify/types': 2.0.0
 
