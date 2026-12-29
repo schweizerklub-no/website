@@ -22,7 +22,7 @@
     "test:watch": "vitest"
   },
   "dependencies": {
-    "@astrojs/markdown-satteri": "0.5.0",
+    "@astrojs/markdown-satteri": "0.5.1",
     "@astrojs/sitemap": "^3.7.8",
     "@fontsource-variable/dm-sans": "^5.3.1",
     "astro": "^7.4.14",
@@ -33,7 +33,7 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "@astrojs/mdx": "^8.2.0",
+    "@astrojs/mdx": "^8.2.1",
     "@biomejs/biome": "2.6.11",
     "@iconify-json/tabler": "^1.2.52",
     "@tailwindcss/typography": "^0.5.19",
